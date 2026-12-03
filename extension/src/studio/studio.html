@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TableSnap Studio — TableSnap Local</title>
+  <link rel="stylesheet" href="studio.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-left">
+      <img src="../../icons/icon-48.png" alt="TableSnap Local" class="logo" width="28" height="28" />
+      <input type="text" id="dataset-title" class="title-input" placeholder="Dataset name…" aria-label="Dataset name" />
+      <span id="stats-pill" class="stats-pill">0 rows × 0 cols</span>
+    </div>
+    <div class="topbar-right">
+      <button type="button" id="btn-pro" class="tier-btn">Free · Unlock Pro ($9)</button>
+      <button type="button" id="btn-copy-tsv" class="btn btn-sec">Copy for Sheets</button>
+      <button type="button" id="btn-dl-csv" class="btn btn-sec">Download CSV</button>
+      <button type="button" id="btn-dl-xlsx" class="btn btn-pri">
+        Download Excel (.xlsx) <span class="pro-tag" id="xlsx-tag">PRO</span>
+      </button>
+    </div>
+  </header>
+
+  <section class="toolbar">
+    <div class="tool-group">
+      <input type="search" id="row-search" class="search-input" placeholder="Filter rows by keyword…" />
+      <label class="toggle-chip">
+        <input type="checkbox" id="opt-dedup" />
+        <span>Deduplicate Rows</span>
+        <span class="pro-tag" id="dedup-tag">PRO</span>
+      </label>
+      <label class="toggle-chip">
+        <input type="checkbox" id="opt-numbers" />
+        <span>Clean Currency/Numbers</span>
+        <span class="pro-tag" id="num-tag">PRO</span>
+      </label>
+    </div>
+
+    <div class="tool-group">
+      <button type="button" id="btn-append-merge" class="btn btn-sec btn-sm">
+        + Add to Multi-Page Queue <span class="pro-tag" id="merge-tag">PRO</span>
+      </button>
+      <button type="button" id="btn-copy-md" class="btn btn-sec btn-sm">Copy Markdown</button>
+      <button type="button" id="btn-dl-json" class="btn btn-sec btn-sm">
+        JSON <span class="pro-tag" id="json-tag">PRO</span>
+      </button>
+      <button type="button" id="btn-copy-sql" class="btn btn-sec btn-sm">
+        Copy SQL <span class="pro-tag" id="sql-tag">PRO</span>
+      </button>
+    </div>
+  </section>
+
+  <main class="table-wrap">
+    <div id="missing-state" class="missing" hidden>
+      <h2>No dataset loaded</h2>
+      <p>Click the TableSnap Local icon on any webpage to extract tables or lists.</p>
+    </div>
+    <table id="data-table" class="grid-table">
+      <thead id="table-head"></thead>
+      <tbody id="table-body"></tbody>
+    </table>
+    <p id="preview-note" class="preview-note" hidden></p>
+  </main>
+
+  <footer class="statusbar">
+    <span id="source-label" class="muted">100% local processing · Nothing uploaded</span>
+    <span class="muted">Click any column header to rename · Uncheck to exclude column</span>
+  </footer>
+
+  <div id="toast" class="toast" role="status" hidden></div>
+
+  <dialog id="pro-dialog" class="modal">
+    <div class="modal-box">
+      <div class="modal-head">
+        <h3>Unlock TableSnap Local Pro</h3>
+        <button type="button" id="btn-close-pro" class="icon-close" aria-label="Close">×</button>
+      </div>
+      <p id="pro-reason" class="reason-pill" hidden></p>
+
+      <div id="studio-pro-active" hidden>
+        <div class="pro-active-card">
+          <strong>Pro Lifetime Activated</strong>
+          <p id="studio-pro-email" class="muted"></p>
+        </div>
+        <div class="modal-actions">
+          <button type="button" id="btn-studio-deactivate" class="btn btn-sec btn-sm">Deactivate</button>
+          <button type="button" id="btn-studio-done" class="btn btn-pri btn-sm">Done</button>
+        </div>
+      </div>
+
+      <div id="studio-pro-upgrade">
+        <p class="muted">One-time payment on Gumroad. No cloud servers, no recurring subscription.</p>
+        <ul class="perks">
+          <li>Real styled <strong>Microsoft Excel (.xlsx)</strong> downloads</li>
+          <li><strong>Smart Card / List</strong> extraction for product grids &amp; directories</li>
+          <li><strong>Row Deduplication</strong> &amp; automatic <strong>Currency/Number cleaning</strong></li>
+          <li><strong>Multi-Page Merge Queue</strong> (combine paginated tables into 1 sheet)</li>
+          <li><strong>JSON</strong> &amp; <strong>SQL INSERT</strong> export + clean unbranded Markdown</li>
+        </ul>
+        <a id="studio-buy-link" class="btn btn-pri full" target="_blank" rel="noopener noreferrer">Buy Lifetime Pro — $9</a>
+        <div class="divider"><span>Have a Gumroad license key?</span></div>
+        <input type="text" id="studio-key-input" class="key-input" placeholder="XXXXXXXX-XXXXXXXX-XXXXXXXX-XXXXXXXX" spellcheck="false" />
+        <p id="studio-key-feedback" class="feedback" role="status"></p>
+        <button type="button" id="btn-studio-activate" class="btn btn-sec full">Activate Pro License</button>
+      </div>
+    </div>
+  </dialog>
+
+  <script type="module" src="studio.js"></script>
+</body>
+</html>

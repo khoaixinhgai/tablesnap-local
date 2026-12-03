@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TableSnap Local</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="brand">
+      <img src="../../icons/icon-48.png" alt="TableSnap Local" class="logo" width="28" height="28" />
+      <div>
+        <h1>TableSnap Local</h1>
+        <p class="subtitle">Web Tables &amp; Lists → Excel · 100% local</p>
+      </div>
+    </div>
+    <button type="button" id="tier-btn" class="tier-pill">Free · Upgrade</button>
+  </header>
+
+  <main class="main">
+    <div id="error-banner" class="banner banner-error" role="alert" hidden></div>
+    <div id="toast-banner" class="banner banner-ok" role="status" hidden></div>
+
+    <section class="card">
+      <div class="section-head">
+        <h2>Detected on This Page</h2>
+        <button type="button" id="btn-rescan" class="link-btn">Rescan</button>
+      </div>
+      <div id="scan-status" class="muted">Scanning active tab…</div>
+      <ul id="detected-list" class="item-list"></ul>
+    </section>
+
+    <section id="merge-card" class="card merge-card" hidden>
+      <div class="section-head">
+        <h2>Multi-Page Merge Queue</h2>
+        <button type="button" id="btn-clear-merge" class="link-btn danger">Clear</button>
+      </div>
+      <div class="merge-row">
+        <span id="merge-summary" class="muted"></span>
+        <button type="button" id="btn-open-merge" class="btn-mini btn-primary">Open Merged</button>
+      </div>
+    </section>
+
+    <section class="card">
+      <div class="section-head">
+        <h2>Recent Local Exports</h2>
+        <div class="row-gap">
+          <span id="history-quota" class="muted">0 / 3</span>
+          <button type="button" id="btn-clear-history" class="link-btn danger" hidden>Clear</button>
+        </div>
+      </div>
+      <ul id="history-list" class="item-list"></ul>
+      <div id="history-empty" class="empty">No datasets saved locally yet.</div>
+    </section>
+  </main>
+
+  <dialog id="license-dialog" class="modal">
+    <div class="modal-box">
+      <div class="modal-head">
+        <h3>TableSnap Local Pro</h3>
+        <button type="button" id="btn-close-license" class="icon-close" aria-label="Close">×</button>
+      </div>
+
+      <div id="pro-active-view" hidden>
+        <div class="pro-box">
+          <strong>Pro Lifetime Active</strong>
+          <p id="pro-email" class="muted"></p>
+        </div>
+        <div class="modal-actions">
+          <button type="button" id="btn-deactivate" class="btn-sec">Remove Key</button>
+          <button type="button" id="btn-done" class="btn-pri">Done</button>
+        </div>
+      </div>
+
+      <div id="pro-upgrade-view">
+        <p class="muted">Pay once on Gumroad. Zero cloud uploads, zero monthly subscriptions.</p>
+        <ul class="perks">
+          <li>Export real styled <strong>Excel (.xlsx)</strong> workbooks</li>
+          <li><strong>Smart Card / List</strong> extractor for product grids &amp; directories</li>
+          <li><strong>Data Cleaner</strong>: deduplicate rows &amp; strip currency symbols</li>
+          <li><strong>Multi-Page Merge Queue</strong> (combine Page 1 + 2 + 3 into 1 Excel)</li>
+          <li>Export <strong>JSON</strong> &amp; <strong>SQL INSERT</strong> + 50 saved datasets</li>
+        </ul>
+        <a id="buy-link" class="btn-pri full" target="_blank" rel="noopener noreferrer">Get Lifetime Pro — $9 one-time</a>
+        <div class="divider"><span>Already have a license key?</span></div>
+        <input type="text" id="license-input" class="input" placeholder="XXXXXXXX-XXXXXXXX-XXXXXXXX-XXXXXXXX" spellcheck="false" />
+        <p id="license-feedback" class="feedback" role="status"></p>
+        <button type="button" id="btn-activate" class="btn-sec full">Activate License Key</button>
+      </div>
+    </div>
+  </dialog>
+
+  <script type="module" src="popup.js"></script>
+</body>
+</html>

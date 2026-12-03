@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TableSnap Local — Extract Any Web Table or List to Excel &amp; CSV</title>
+  <meta name="description" content="1-click export of webpage tables and product lists to real Excel (.xlsx), UTF-8 CSV, Google Sheets, Markdown, JSON, or SQL — 100% local." />
+  <style>
+    :root { color-scheme: dark; --bg:#070b14; --surface:#0f172a; --border:#1e293b; --text:#f8fafc; --muted:#94a3b8; --accent:#22c55e; --ok:#4ade80; }
+    * { box-sizing: border-box; }
+    body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif; background:radial-gradient(circle at top center,rgba(34,197,94,0.14),transparent 45%),var(--bg); color:var(--text); line-height:1.6; }
+    a { color:#4ade80; }
+    .wrap { max-width:1000px; margin:0 auto; padding:0 20px; }
+    .nav { display:flex; justify-content:space-between; align-items:center; padding:18px 0; border-bottom:1px solid var(--border); }
+    .nav-brand { font-weight:800; font-size:16px; color:var(--text); text-decoration:none; }
+    .nav-links { display:flex; gap:18px; font-size:14px; }
+    .nav-links a { color:var(--muted); text-decoration:none; }
+    .hero { text-align:center; padding:64px 0 44px; }
+    .pill { display:inline-block; padding:5px 12px; border-radius:999px; background:rgba(34,197,94,0.14); border:1px solid rgba(34,197,94,0.4); color:#86efac; font-size:12.5px; font-weight:600; margin-bottom:16px; }
+    h1 { margin:0 auto 14px; max-width:740px; font-size:clamp(32px,5vw,50px); line-height:1.1; letter-spacing:-0.03em; }
+    .hero p { margin:0 auto 26px; max-width:600px; color:var(--muted); font-size:17px; }
+    .cta { display:flex; justify-content:center; gap:12px; flex-wrap:wrap; }
+    .btn { display:inline-flex; align-items:center; justify-content:center; padding:12px 22px; border-radius:10px; font-weight:700; text-decoration:none; font-size:15px; }
+    .btn-pri { background:linear-gradient(135deg,#22c55e,#10b981); color:#052e16; }
+    .btn-sec { background:var(--surface); border:1px solid #334155; color:var(--text); }
+    .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:16px; margin:40px 0; }
+    .card { background:var(--surface); border:1px solid var(--border); border-radius:14px; padding:22px; }
+    .card h3 { margin:0 0 8px; }
+    .card p { margin:0; color:var(--muted); font-size:14px; }
+    .pricing { display:grid; grid-template-columns:repeat(auto-fit,minmax(290px,1fr)); gap:18px; max-width:760px; margin:24px auto 60px; }
+    .price-card { background:var(--surface); border:1px solid var(--border); border-radius:16px; padding:24px; display:flex; flex-direction:column; gap:14px; }
+    .price-card.featured { border-color:var(--accent); }
+    .price { font-size:36px; font-weight:800; }
+    .price small { font-size:14px; color:var(--muted); font-weight:500; }
+    ul { list-style:none; padding:0; margin:0; display:grid; gap:7px; font-size:14px; }
+    li::before { content:'✓ '; color:var(--ok); font-weight:700; }
+    footer { border-top:1px solid var(--border); padding:26px 0 42px; color:var(--muted); font-size:13px; display:flex; justify-content:space-between; flex-wrap:wrap; gap:12px; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <nav class="nav">
+      <a class="nav-brand" href="./index.html">TableSnap Local</a>
+      <div class="nav-links">
+        <a href="#features">Features</a>
+        <a href="#pricing">Pricing</a>
+        <a href="./privacy.html">Privacy Policy</a>
+      </div>
+    </nav>
+
+    <header class="hero">
+      <span class="pill">100% Local · Zero Cloud · Works on Any Website</span>
+      <h1>Turn any webpage table or list into clean Excel in 1 click.</h1>
+      <p>No fragile scraping scripts. No $39/month SaaS subscriptions. Extract HTML tables, ARIA grids, and repeated product lists straight into Excel (.xlsx), UTF-8 CSV, or Google Sheets.</p>
+      <div class="cta">
+        <a class="btn btn-pri" href="#pricing">Install Free for Chrome</a>
+        <a class="btn btn-sec" href="https://tienthanh55.gumroad.com/l/tablesnap-local-pro" target="_blank" rel="noopener noreferrer">Get Lifetime Pro — $9</a>
+      </div>
+    </header>
+
+    <section id="features" class="grid">
+      <article class="card">
+        <h3>Instant Visual Detection</h3>
+        <p>Open TableSnap on any page to auto-detect HTML tables, modern ARIA data grids, and repeating product/directory lists with live green highlight on hover.</p>
+      </article>
+      <article class="card">
+        <h3>Clean Before You Export</h3>
+        <p>Rename or hide columns, filter rows by keyword, remove duplicates, strip currency symbols ($ / VND), and merge multiple paginated pages into one Excel sheet.</p>
+      </article>
+      <article class="card">
+        <h3>Real .xlsx, CSV, Sheets &amp; SQL</h3>
+        <p>Paste directly into Google Sheets, download UTF-8 CSV (Unicode-safe for Excel), or export styled Excel (.xlsx), Markdown tables, JSON, and SQL INSERT statements.</p>
+      </article>
+    </section>
+
+    <section id="pricing" class="pricing">
+      <div class="price-card">
+        <h3>Free</h3>
+        <div class="price">$0 <small>forever</small></div>
+        <ul>
+          <li>Unlimited HTML &amp; ARIA table detection</li>
+          <li>1-click Copy for Google Sheets &amp; Excel</li>
+          <li>UTF-8 CSV &amp; Markdown table export</li>
+          <li>Rename/exclude columns &amp; filter rows</li>
+          <li>No account or login required</li>
+        </ul>
+      </div>
+      <div class="price-card featured">
+        <h3>Lifetime Pro</h3>
+        <div class="price">$9 <small>one-time</small></div>
+        <ul>
+          <li>Real styled Microsoft Excel (.xlsx) export</li>
+          <li>Smart Card / List extractor for product grids</li>
+          <li>Row deduplication &amp; currency/number cleaning</li>
+          <li>Multi-Page Merge Queue (Page 1 + 2 + 3)</li>
+          <li>JSON &amp; SQL INSERT export + 50 saved datasets</li>
+        </ul>
+        <a class="btn btn-pri" href="https://tienthanh55.gumroad.com/l/tablesnap-local-pro" target="_blank" rel="noopener noreferrer">Buy Pro License Key ($9)</a>
+      </div>
+    </section>
+
+    <footer>
+      <span>© 2026 TableSnap Local · 100% local-first data extraction</span>
+      <span><a href="./privacy.html">Privacy Policy</a> · <a href="mailto:tienthanh.phamm@gmail.com">Support</a></span>
+    </footer>
+  </div>
+</body>
+</html>
