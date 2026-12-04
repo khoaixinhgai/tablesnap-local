@@ -14,9 +14,9 @@ export const APP_CONFIG = Object.freeze({
 
   gumroad: Object.freeze({
     verifyEndpoint: 'https://api.gumroad.com/v2/licenses/verify',
-    // Paste your Gumroad Product ID after creating TableSnap Local Pro on Gumroad
-    productId: 'REPLACE_WITH_TABLESNAP_GUMROAD_PRODUCT_ID',
-    checkoutUrl: 'https://tienthanh55.gumroad.com/l/tablesnap-local-pro',
+    // Shared Local Studio All-Access Pro Pass ($9 one-time unlocks all Local Studio extensions)
+    productId: 'rrks8ehj2AgbhE7_F-Juzg==',
+    checkoutUrl: 'https://tienthanh55.gumroad.com/l/bugsnap-local-pro',
     priceDisplay: '$9 one-time',
     reverifyIntervalMs: 7 * 24 * 60 * 60 * 1000,
   }),
